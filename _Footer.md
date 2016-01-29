@@ -1,1 +1,1 @@
-"_Take care of the pence, and the pounds will take care of themselves_" (William Lowndes)
+"The most important property of a program is whether it accomplishes the intention of its user" (C.A.R. Hoare)
